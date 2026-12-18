@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: svoicord
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/server-info
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: DATA_DIR
+        value: /tmp/svoicord-data
